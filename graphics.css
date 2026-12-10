@@ -3,15 +3,40 @@ body.text{
 }
 
 img.icon{
-    width: 150px;
-    height: 100px;
+    width: 90px;
+    height: 50px;
     position:absolute;
-    right: 12px;
+    margin: auto;
+    right: 760px;
+    top: 15px;
 }
+
 body{
     margin: 0;
     padding: 0;
     background-color:#f8dddb;
 }
 
+.wheel-container{
+    width: 100%;
+    display: flex;/* dung de can chinh hinh tron o giua theo res*/
+    justify-content: center; /*theo truc nam ngang*/
+    align-items: center; /* theo truc doc */
+    position: relative;
+}
+.circle-1{
+    width: 500px;
+    height: 500px;
+    border: 5px solid white;
+    background-color: black;
+    border-radius: 50%; /* dung de bo goc hinh vuong*/
+    transition: 2s;
+}
 
+#spin{
+    position: absolute;
+    top: 37%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
