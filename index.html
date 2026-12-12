@@ -6,12 +6,20 @@
     <link rel="stylesheet" href="./graphics.css">
     <title>SpinWheel</title>
 </head>
-<body class="text">
+<body class="bigblack">
     <h1> SPIN WHEEL<img class="icon" src="begin.png"></h1>
-    <button id="spin">Spin</button>
     <span class="arrow"></span>
-    <div class="wheel-container">
+    <div class="wheelContainer">
         <div class="circle-1"></div>
+        <button id="spin">Spin</button>
+    </div>
+    <div class="inputContainer">
+        <h2>Input</h2>
+        <div class="inputBox">
+            <input type="text" id="Inputs" placeholder="Enter ">
+            <button id="add">Add</button>
+        </div>
+        <div id="inputList"></div>
     </div>
 </body>
 </html>
