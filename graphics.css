@@ -26,12 +26,17 @@ body{
     position: relative;
 }
 .circle-1{
-    width: 500px;
-    height: 500px;
+    /* width: 500px;
+    height: 500px; */
+
+    width: 55vw;
+    max-width: 500px;
+    aspect-ratio: 1/1; /*giu ti le cua hinh tron*/
+    box-sizing: border-box; /*tinh theo border*/
+
     border: 5px solid white;
     background-color: black;
     border-radius: 50%; /* dung de bo goc hinh vuong*/
-    transition: 2s;
     position: absolute;
 }
 
@@ -60,4 +65,48 @@ body{
     position: absolute;
     right: 25px;
     top: 50px;
+
+    width: 250px;
+    padding: 15px;
+
+    background-color: rgba(255, 242, 249, 0.918);
+    gap: 5px;
+}
+
+.inputBox{
+    position: relative;
+    padding: 10px;
+}
+
+.inputBox button{
+    width: 45px;
+    cursor: pointer;
+    background-color: #f8dddb;
+    border-radius: 15%;
+}
+
+.item{
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+
+@media (max-width: 768px){ /*tu dong dieu chinh khi thay doi ve res*/
+    .wheelContainer{
+        height: 55vh;
+        min-height: 280px ;
+    }
+
+    .circle-1{
+        width: 60vw;
+        max-width: 380px;
+    }
+    .inputContainer{
+        position: relative;
+        top: auto;
+        right: auto;
+        margin: auto;
+        width: 90%;
+    }
 }
