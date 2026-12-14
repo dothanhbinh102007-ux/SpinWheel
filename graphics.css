@@ -13,7 +13,7 @@ img.Best1{
     position: absolute;
     background-color: black;
     width: 400px;
-    height: 40%;
+    height: 80%;
     left: 20px;
 }
 
@@ -22,7 +22,8 @@ img.OngGia{
     height: auto;
     width: 400px;
     top: 25vw;
-    left: 20px;
+    right: 12px;
+    text-decoration: none;
 }
 
 body{

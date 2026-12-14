@@ -74,7 +74,7 @@ addButton.addEventListener("click", function(){
     newDivInList.classList.add("item");
 
     /* hien thi tren web*/
-    newDivInList.textContent = count + ": " + value;
+    newDivInList.textContent = "Be" + ": " + value;
 
     //them nut xoa
     let deleteButton = document.createElement("button");
