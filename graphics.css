@@ -12,7 +12,7 @@ img.icon{
 img.Best1{
     position: absolute;
     background-color: black;
-    width: 400px;
+    width: 330px;
     height: 80%;
     left: 20px;
 }
@@ -25,7 +25,12 @@ img.OngGia{
     right: 12px;
     text-decoration: none;
 }
-
+img.Best2{
+    position: absolute;
+    width: 300px;
+    height: 730px;
+    left: 20vw;
+}
 body{
     margin: 0;
     padding: 0;
