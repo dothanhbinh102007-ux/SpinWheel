@@ -51,7 +51,7 @@ body{
     box-sizing: border-box; /*tinh theo border*/
 
     border: 5px solid white;
-    background-color: black;
+    background-color: gray;
     border-radius: 50%; /* dung de bo goc hinh vuong*/
     position: absolute;
 }
@@ -105,9 +105,11 @@ body{
 }
 
 .inputBox button{
-    width: 45px;
+    width: 48px;
     cursor: pointer;
     background-color: #f8dddb;
+    border: 8px solid #f8dddb;
+    font-weight: bold;
     border-radius: 15%;
 }
 
@@ -126,6 +128,15 @@ body{
     font-size: 40px;
     font-weight: bold;
     color: #FFFFFF;
+}
+
+.item button{
+    background-color: rgb(245, 117, 196);
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+    border: 8px solid rgb(245, 117, 196) ;
+    margin-left: 5px;
 }
 
 @media (max-width: 768px){ /*tu dong dieu chinh khi thay doi ve res*/
